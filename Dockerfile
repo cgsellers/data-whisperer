@@ -1,5 +1,5 @@
 # Dockerfile for data-whisperer: multi-agent analytics platform
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 LABEL org.opencontainers.image.title="data-whisperer"
 LABEL org.opencontainers.image.description="Multi-agent analytics platform: natural language → SQL, charts, code, narratives"
